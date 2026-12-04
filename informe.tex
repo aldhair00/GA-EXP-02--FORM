@@ -1,0 +1,273 @@
+%============================================================
+% INFORME DE COEVALUACION DE EXPOSICIONES (GA-EXP-02 - FORM)
+% Aplicaciones Distribuidas (ISR-701) -- UTEQ -- SPA 2026-2027
+% Compilacion: pdflatex -> pdflatex
+%============================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-noquoting]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,top=2.15cm,bottom=2.0cm,left=2.0cm,right=2.0cm,headheight=22pt,headsep=0.45cm,footskip=0.9cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{xltabular}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{amsmath}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+
+\definecolor{uteqBlue}{HTML}{123F6B}
+\definecolor{uteqBlueLight}{HTML}{EAF0F6}
+\definecolor{uteqGray}{HTML}{F3F5F7}
+\definecolor{uteqText}{HTML}{263445}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt}
+\renewcommand{\arraystretch}{1.22}
+\setlength{\tabcolsep}{4pt}
+\setlength{\emergencystretch}{2em}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\hdr}[1]{\textcolor{white}{\bfseries #1}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{uteqBlue}{UTEQ \textbar\ Aplicaciones Distribuidas}}
+\fancyhead[R]{\small\textcolor{uteqText}{GA-EXP-02 - FORM}}
+\fancyfoot[L]{\small\textcolor{gray}{Informe de coevaluación}}
+\fancyfoot[R]{\small\textcolor{gray}{Página \thepage\ de \pageref{LastPage}}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.3pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{uteqBlue}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{uteqBlue!55}\leaders\hrule height \footrulewidth\hfill}}
+
+\titleformat{\section}
+  {\Large\bfseries\color{uteqBlue}}
+  {}{0pt}{}
+  [\vspace{2pt}\color{uteqBlue}\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{7pt}
+
+\begin{document}
+
+%============================================================
+% PORTADA
+%============================================================
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{center}
+\vspace*{1.0cm}
+{\Large\bfseries\color{uteqBlue} UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO}\\[3pt]
+{\normalsize\color{uteqText} Informe académico de evaluación}\\[1.2cm]
+
+{\color{uteqBlue}\rule{0.82\textwidth}{1.2pt}}\\[0.8cm]
+{\Large\bfseries\color{uteqBlue} INFORME DE}\\[0.15cm]
+{\Huge\bfseries\color{uteqBlue} COEVALUACIÓN}\\[0.15cm]
+{\Large\bfseries\color{uteqBlue} DE EXPOSICIONES}\\[0.45cm]
+{\large\color{uteqText} Instrumento GA-EXP-02 - FORM}\\[0.8cm]
+{\color{uteqBlue}\rule{0.82\textwidth}{1.2pt}}\\[1.6cm]
+
+{\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{>{\bfseries\leavevmode\color{uteqBlue}}p{4.0cm}p{8.0cm}}
+Asignatura: & Aplicaciones Distribuidas (ISR-701)\\
+Período académico: & SPA 2026--2027\\
+Evaluador: & Humberto Aldair Herrera Barco\\
+Sesiones evaluadas: & 26 de noviembre y 3 de diciembre de 2026\\
+\end{tabular}}
+
+\vfill
+{\large\bfseries\color{uteqBlue} QUEVEDO -- LOS RÍOS -- ECUADOR}\\[4pt]
+{\normalsize 2026}
+\end{center}
+\end{titlepage}
+
+\setcounter{page}{1}
+
+\section{Equipo LMRT --- T1 RPC, T2 gRPC y T3 RMI}
+
+\small
+\begin{xltabular}{\textwidth}{|C{0.65cm}|L{3.45cm}|C{1.0cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	\endfirsthead
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	\endhead
+	\hline
+	\multicolumn{4}{r}{\small\itshape Continúa en la página siguiente}\\
+	\endfoot
+	\hline
+	\endlastfoot
+	D1 & Cumplimiento de la guía (10) & 4 & Cubrió conceptos de RPC, gRPC y RMI, demostraciones en vivo, comparación con casos externos (Moodle Scheduler, Stripe y Redis, diap.~6, 11 y 16) y propuestas para SGRA, RTV y SSDC con conclusión común (diap.~22). \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 4 & Explicó sin errores: contrato, stub y serialización en RPC (diap.~2), contrato \texttt{.proto} con HTTP/2 y Protocol Buffers binario (diap.~7), registro RMI en el puerto 1099 con \texttt{Remote} y \texttt{RemoteException} (diap.~12), que un deadline vencido no cancela lo ya escrito en el servidor (diap.~11) y \texttt{send()} frente a \texttt{sendAsync()} (diap.~17). Cita documentación oficial de gRPC y Oracle [8], [10], [12]. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 3 & En la grabación vi funcionar las demos en procesos separados: JSON-RPC con servidor y cliente en dos terminales y el caso ``sin asignación'' (diap.~3), gRPC con \texttt{DEADLINE\_EXCEEDED} (diap.~10) y RMI entre dos JVM, 25~°C a 77~°F (diap.~13). El 03/12 Loor mostró el timeout de \texttt{/lenta} (diap.~18), pero la práctica quedó corta por el poco tiempo que tuvo. No comparan alternativas con 3 criterios medidos: el p95 de gRPC frente a los 47,4~ms de REST queda pendiente (diap.~10). \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 4 & Cada integrante liga su propuesta a un caso concreto con razones y límites: gRPC unario para autorizar inspecciones en RTV, con clave de idempotencia (diap.~9--11); en el SSDC, Reinoso concluye que conviene un mapa con expiración sin RMI (diap.~16), es decir, cuándo no usarlo; y las propuestas para SGRA se presentan como supuestos no implementados (diap.~5--6). \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 3 & (a) Nadie leyó; (c) no hubo preguntas, no se pudo observar una respuesta técnica; (d) Toaquiza usó gráficos que ayudan a entender y Reinoso usó figuras antes de mostrar el código; Mera se centró demasiado en la ejecución, aunque el flujo se entendió; (e) expusieron los 4 (Loor el 03/12, con buena explicación en poco tiempo). Al inicio tardaron en arrancar, aunque compartieron enseguida el enlace de la reunión. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 3 & Fuente visible al pie de casi todas las diapositivas; referencias IEEE con DOI y documentación oficial de gRPC, Oracle y Redis (diap.~23--27). La referencia [15] no se cita en ninguna diapositiva y la [7] es un informe propio aún en elaboración. \\
+	\hline
+\end{xltabular}
+\normalsize
+
+\vspace{3pt}\noindent\colorbox{uteqBlueLight}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\textbf{\color{uteqBlue}Nota sugerida:}}}
+\[
+	\frac{10 \cdot 4 + 20 \cdot 4 + 15 \cdot 3 + 20 \cdot 4 + 25 \cdot 3 + 10 \cdot 3}{4} \times \frac{10}{100} = \frac{350}{4} \times 0.1 = 8.75
+\]
+
+\textbf{\color{uteqBlue}Fortaleza:} Reinoso explicó primero con la figura del registro RMI (diap.~12) lo que después mostró en código (diap.~13), lo que hizo entendible la lógica; se notó dominio del tema.
+
+\textbf{\color{uteqBlue}Oportunidad de mejora:} En gRPC, Mera debería explicar el contrato \texttt{.proto} y lo que se espera antes de ejecutar, en lugar de centrarse solo en la ejecución; y el equipo debería tener todo abierto antes de su turno para no tardar en arrancar.
+
+\textbf{\color{uteqBlue}Hoja de campo:} \texttt{hojas\_campo/LMRT.jpg}
+
+\clearpage
+%============================================================
+\section{Equipo CCEG --- T6 Servicios web SOAP y REST}
+
+\small
+\begin{xltabular}{\textwidth}{|C{0.65cm}|L{3.45cm}|C{1.0cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	\endfirsthead
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	\endhead
+	\hline
+	\multicolumn{4}{r}{\small\itshape Continúa en la página siguiente}\\
+	\endfoot
+	\hline
+	\endlastfoot
+	D1 & Cumplimiento de la guía (10) & 4 & Cubrió conceptos (GET, POST, WSDL, sobre SOAP), demostración en vivo, comparación SOAP/REST y decisión para el PFC (diap.~16). \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 4 & Explicó sin errores que noté: GET sin modificar el recurso (diap.~2), códigos 200/401/403/404 (diap.~4), POST con 201 y 400 (diap.~7), idempotencia con clave por operación (diap.~8), WSDL y sobre SOAP 1.2 con espacio de nombres del W3C (diap.~10--11) y SOAP Fault (diap.~15). Cita las especificaciones W3C de SOAP y WSDL [8], [9]. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 2 & Ejecutaron en vivo las demos REST (Spring Boot) y SOAP, pero solo vi el caso exitoso; no observé en vivo el 400, el 404 ni el SOAP Fault que muestran las diap.~4, 7 y 14. La comparación SOAP/REST (diap.~16) es cualitativa, sin 3 criterios medibles. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Recomienda REST para consultar recursos y SOAP cuando el proveedor exige WSDL (diap.~5 y 16), ligado a RTV, SGRA, SSDC y CLAB. Reconoce limitaciones: idempotencia no implementada (diap.~8), manejo de fallos SOAP no probado (diap.~12). No dice explícitamente cuándo no usar cada tecnología. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 2 & (a) Coronel leyó en parte de la teoría; (c) no hubo preguntas, no se pudo observar una respuesta técnica; (d) diapositivas legibles, pero en las demos el IDE se mostró con muy poco zoom; (e) expusieron los 4 integrantes. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 3 & Fuente visible al pie en la mayoría de diapositivas; referencias IEEE con DOI y especificaciones W3C (diap.~17--19). La afirmación ``SOAP intercambia XML'' (diap.~11) se apoya en [7], un artículo sobre agrupamiento de servicios y no en la especificación. Las diap.~17 a 20 repiten el número 15. \\
+	\hline
+\end{xltabular}
+\normalsize
+
+\vspace{3pt}\noindent\colorbox{uteqBlueLight}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\textbf{\color{uteqBlue}Nota sugerida:}}}
+\[
+	\frac{10 \cdot 4 + 20 \cdot 4 + 15 \cdot 2 + 20 \cdot 3 + 25 \cdot 2 + 10 \cdot 3}{4} \times \frac{10}{100} = \frac{290}{4} \times 0.1 = 7.25
+\]
+
+\textbf{\color{uteqBlue}Fortaleza:} La demo SOAP de Juliana Emanuel (diap.~14) usa una reserva concreta de CLAB (RES-123) y separa con claridad un rechazo de validación de una caída del servicio (diap.~15).
+
+\textbf{\color{uteqBlue}Oportunidad de mejora:} Ejecutar en vivo también los casos de error que ya tienen preparados (400, 404 y SOAP Fault) y aumentar el zoom del IDE y la terminal antes de la demo para que el código se lea desde el fondo del aula.
+
+\textbf{\color{uteqBlue}Hoja de campo:} \texttt{hojas\_campo/CCEG.jpg}
+
+\clearpage
+%============================================================
+\section{Equipo EJPZ --- T4 Sockets TCP/UDP y WebSockets}
+
+\small
+\begin{xltabular}{\textwidth}{|C{0.65cm}|L{3.45cm}|C{1.0cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	\endfirsthead
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	\endhead
+	\hline
+	\multicolumn{4}{r}{\small\itshape Continúa en la página siguiente}\\
+	\endfoot
+	\hline
+	\endlastfoot
+	D1 & Cumplimiento de la guía (10) & 4 & Cubrió conceptos TCP/UDP y WebSocket, cuatro prácticas en vivo, comparación con LinkedIn/CompuTrabajo (diap.~10) y conclusión para el PFC (diap.~11). \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 3 & Explicó correctamente el saludo de 3 vías y la entrega confirmada de TCP frente a UDP (diap.~3), WebSocket sobre una conexión TCP con \texttt{Upgrade} y HTTP 101 (diap.~4) y SSE como unidireccional (diap.~6). En la diap.~8 declara CP ante partición y a la vez ``PA/EL'' y ``PC/EC'', clasificación PACELC contradictoria. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 3 & Cada integrante hizo su práctica en vivo y todas funcionaron: UDP frente a WebSocket con HTTP 101 en DevTools (diap.~4), tramas WS (diap.~6), bloqueo de escrituras (diap.~8) y caso de fallo con Ctrl+C y reconexión escalonada (diap.~9). La comparación (diap.~10) usa criterios cualitativos, no medibles. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Elige TCP porque una postulación o alerta perdida no es aceptable y deja UDP para multimedia o telemetría (diap.~3); reconoce el costo en RAM por sockets abiertos (diap.~10) y que los fallos no son transparentes (diap.~7). No indica cuándo no usar WebSocket en JobFinder. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 3 & (a) Leían poco; Paca leyó algo más que el resto; España y Jaramillo fueron los que más hablaron; (c) [pregunta y respuesta]; (d) [legibilidad]; (e) expusieron los 4 integrantes. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 2 & Referencias IEEE con DOI (diap.~12--13). Las diap.~5 y 7 no muestran fuente; la diap.~4 menciona el RFC 6455, que no está en las referencias; el dato ``lectura en caché $<5$~ms'' (diap.~8) no indica fuente ni medición. \\
+	\hline
+\end{xltabular}
+\normalsize
+
+\vspace{3pt}\noindent\colorbox{uteqBlueLight}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\textbf{\color{uteqBlue}Nota sugerida:}}}
+\[
+	\frac{10 \cdot 4 + 20 \cdot 3 + 15 \cdot 3 + 20 \cdot 3 + 25 \cdot 3 + 10 \cdot 2}{4} \times \frac{10}{100} = \frac{300}{4} \times 0.1 = 7.5
+\]
+
+\textbf{\color{uteqBlue}Fortaleza:} La práctica 4 de Luis Alberto Paca (diap.~9) mostró un caso de fallo real: detuvo el servidor con Ctrl+C y el cliente se reconectó solo al reiniciarlo.
+
+\textbf{\color{uteqBlue}Oportunidad de mejora:} Corregir la clasificación PACELC de la diap.~8 (elegir una sola postura para JobFinder y justificarla) y citar el RFC 6455 como fuente primaria del protocolo WebSocket.
+
+\textbf{\color{uteqBlue}Hoja de campo:} \texttt{hojas\_campo/EJPZ.jpg}
+
+\clearpage
+%============================================================
+\section{Equipo Zambrano, Manotoa, Piguave y Silva --- T5 Pub/Sub MQTT y JMS}
+
+\small
+\begin{xltabular}{\textwidth}{|C{0.65cm}|L{3.45cm}|C{1.0cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	\endfirsthead
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	\endhead
+	\hline
+	\multicolumn{4}{r}{\small\itshape Continúa en la página siguiente}\\
+	\endfoot
+	\hline
+	\endlastfoot
+	D1 & Cumplimiento de la guía (10) & 4 & Cubrió conceptos pub/sub, MQTT, JMS y AMQP, demostraciones en vivo, comparación de las tres (diap.~13) y recomendación para el SSDC (diap.~14). \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 4 & Explicó sin errores: desacoplamiento pub/sub (diap.~3), tópicos con comodín \texttt{+} y QoS 0, 1 y 2 (diap.~7), JMS como API cuyo protocolo depende del proveedor (diap.~9), cola frente a tópico (diap.~9) y exchange/binding de AMQP 0-9-1 distinto de AMQP 1.0 (diap.~12). Cita OASIS MQTT 5.0, Jakarta Messaging 3.1 y OASIS AMQP 1.0. Silva y Piguave mostraron dominio de la teoría. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 3 & En vivo, en terminales separadas: un evento recibido por dos suscriptores con Mosquitto (diap.~4), caso de fallo con auditoría desconectada y reconexión en MQTTX (diap.~8) y JMS con Apache Artemis (diap.~10). Zambrano hizo dos prácticas con alternativas de conexión y desconexión. La comparación (diap.~13) tiene 4 criterios, pero cualitativos. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 4 & Descarta MQTT para el SSDC porque no tiene dispositivos con poco ancho de banda y JMS porque ata el diseño a Java (diap.~13); recomienda AMQP con RabbitMQ y reconoce compromisos: un componente más, consistencia eventual y duplicados (diap.~14); pide medir con la carga real antes de adoptarlo. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 3 & (a) Nadie leyó; Zambrano, Piguave y Silva fueron los que más hablaron; (c) no hubo preguntas, no se pudo observar una respuesta técnica; (d) [legibilidad]; (e) expusieron los 4 integrantes. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 3 & Cada diapositiva indica sus fuentes; usa especificaciones OASIS y Jakarta y manuales de Mosquitto (diap.~16--19). La diap.~7 cita ``AWS IoT Core'', que no figura en las referencias, y la referencia [21] es de 2018 y sin DOI. \\
+	\hline
+\end{xltabular}
+\normalsize
+
+\vspace{3pt}\noindent\colorbox{uteqBlueLight}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\textbf{\color{uteqBlue}Nota sugerida:}}}
+\[
+	\frac{10 \cdot 4 + 20 \cdot 4 + 15 \cdot 3 + 20 \cdot 4 + 25 \cdot 3 + 10 \cdot 3}{4} \times \frac{10}{100} = \frac{350}{4} \times 0.1 = 8.75
+\]
+
+\textbf{\color{uteqBlue}Fortaleza:} La práctica de MQTTX (diap.~8) demostró con cifras qué pasa al desconectar un suscriptor: 2 recepciones con ambos conectados, 1 con auditoría desconectada y 2 tras reconectar.
+
+\textbf{\color{uteqBlue}Oportunidad de mejora:} Convertir la tabla de la diap.~13 en una comparación medible (por ejemplo latencia o mensajes por segundo medidos en su propia práctica) y agregar a las referencias toda fuente que aparezca en una diapositiva, como AWS IoT Core.
+
+\textbf{\color{uteqBlue}Hoja de campo:} \texttt{hojas\_campo/Pub-Sub.jpg}
+
+\clearpage
+
+\end{document}
